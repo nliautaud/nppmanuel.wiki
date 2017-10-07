@@ -1,5 +1,3 @@
-# Function List
-
 Ce [[plugin|Plugins]] permet de lister, trier et filtrer les fonctions de son programme afin d'y accéder rapidement.
 
 Le plugin [[SourceCookifier]] propose la même fonctionnalité, et au delà.
