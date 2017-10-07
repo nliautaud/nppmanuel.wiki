@@ -1,11 +1,9 @@
-Le processus d'installation à partir de [l'installeur](telechargement.md) se résume en deux étapes :
+Le processus d'installation à partir de [[l'installeur|Téléchargement]] se résume en deux étapes :
 
 1. Lancer l'exécutable
 2. Cliquer frénétiquement sur le bouton "Suivant"
 
-Notepad++ n'installera pas de logiciels tiers ou de bandeaux publicitaires. Ainsi, pour la version courte, il suffit de faire confiance aveugle aux différents écrans d'installation, sans rien changer, jusqu'à ce que le logiciel se lance.
-
-Notepad++ est un logiciel propre à Windows et il n'existe pas de version pour Mac ou Linux. Il est toutefois possible d'installer la version Windows sur Linux : [Installer Notepad++ sous Linux](linux)
+Notepad++ n'installera pas de logiciels tiers ou de bandeaux publicitaires. Ainsi, pour la version courte, il suffit de faire confiance aux différents écrans d'installation, sans rien changer, jusqu'à ce que le logiciel se lance.
 
 ## Détails de l'installation
 
@@ -46,11 +44,11 @@ Choisir quels composants installer permet d'omettre des fonctionnalités non dé
 ### Les options
 
 ![Le choix des options lors de l'installation de Notepad++](https://github.com/nliautaud/nppmanuel/blob/master/images/installation/06_options.png)
+
 - `Don't use %APPDATA%` place les fichiers de configuration dans le répertoire d'installation, au lieu du répertoire de Windows dédié. Le logiciel deviens complètement séparé du système  d'exploitation : on dit qu'il est portable et peut être déplacé, installé sur un support amovible (clé USB, etc.) ou un répertoire synchronisé (Dropbox, etc.). Ce type de configuration permet de conserver son environnement de travail entre différents ordinateurs sans aucun accroc.
 - `Allow plugins to be loaded from notepad++/plugins` permet d'installer des plugins manuellement, sans passer par le gestionnaire de plugins intégré, en les copiant directement dans le répertoire indiqué.
 - `Create shortcut on Desktop` crée un raccourci sur le bureau.
 - `Use the old obsolete and monstruous icon` remplace la nouvelle icône npp_icon_new par l'ancienne npp_icon_old. Vous pouvez le faire. Ce n'est pas obligatoire, mais vous pouvez le faire.
-</ul>
 
 ### L'installation
 ![L'écran de chargement de l'installation de Notepad++](https://github.com/nliautaud/nppmanuel/blob/master/images/installation/07_loading.png)
@@ -58,4 +56,4 @@ Choisir quels composants installer permet d'omettre des fonctionnalités non dé
 
 L'installation à proprement parler ne prendra généralement que quelques secondes.
 
-Notepad++ est installé, il ne reste plus qu'à le lancer.
+Notepad++ est installé, il ne reste plus qu'à le lancer et découvrir [[l'interface|Interface]].
