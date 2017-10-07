@@ -14,7 +14,6 @@ En enregistrant l'appui sur la touche Fin du clavier.
 1
 2
 3
-
 ```
 Donnerait par exemple, en rajoutant `.0` :
 
