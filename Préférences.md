@@ -17,6 +17,6 @@
 - [[Autocomplétion]]
 - [[Préférences diverses]]
 
-Les options de configuration sont stockées dans un fichier `.xml` à la racine du dossier `AppData`.
+Les options de configuration sont stockées dans un fichier `.xml` à la racine des [[Fichiers de configuration]].
 
     %APPDATA%\Notepad++\config.xml
