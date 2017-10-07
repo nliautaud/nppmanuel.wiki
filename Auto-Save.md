@@ -1,11 +1,11 @@
 
-Ce plugin permet un enregistrement automatique des fichiers ouverts dans Notepad++ avec un intervalle de temps prédéfini ou lors d'une perte de focus.
+Ce [[plugin|Plugins]] permet un enregistrement automatique des fichiers ouverts dans [[Notepad++]] avec un intervalle de temps prédéfini ou lors d'une perte de focus.
 
 Page du développeur : http://sites.google.com/site/fstellari2/npp_plugins
 
 ## Utilisation
 
-L'enregistrement automatique n'est pas activé par défaut : il vous faut passer par les options du plugin pour y remédier.
+L'enregistrement automatique doit être activé dans les options du plugin.
 
 ## Options
 
