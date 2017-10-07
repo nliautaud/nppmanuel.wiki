@@ -1,5 +1,3 @@
-# Plugins
-
 Un plugin, ou complément, est un petit programme distinct, généralement créé par un tiers ou un groupe de bénévoles, qui se rajoute au logiciel principal afin d'étendre ses fonctionnalités. Il en existe plus d'une centaine pour Notepad++, directement gérés au sein du logiciel par le [[Plugin manager]], listés sur la page [Plugin Central](http://sourceforge.net/apps/mediawiki/notepad-plus/index.php?title=Plugin_Central) du wiki anglophone et souvent disponibles par le projet Sourceforge [npp-plugins](http://sourceforge.net/projects/npp-plugins/files).
 
 Quelques plugins particulièrement utiles sont disponibles par défaut dans Notepad++ si l'option plugins a été laissée cochée lors de l' [[Installation]]. S'ils sont absents il faudra procéder à l'installation manuelle du Plugin Manager. La liste change régulièrement, version après version, au gré des besoins et des compatibilités.
