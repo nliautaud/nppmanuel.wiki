@@ -4,6 +4,18 @@
 |![Notepad++ version plus plus](https://github.com/nliautaud/nppmanuel/blob/master/images/npp_interface_simple.png)|![Notepad++ version moins moins](https://github.com/nliautaud/nppmanuel/blob/master/images/npp_interface_complexe.png)|
 |:-:|:-:|
 
+- [[Préférences générales]]
+- [[Zones d'édition]]
+- [[Nouveau document]]
+- [[Dossier par défaut]]
+- [[Historique des fichiers récents]]
+- [[Extensions de fichier]]
+- [[Menu langage]]
+- [[Tabulations]]
+- [[Impression]]
+- [[Sauvegarde]]
+- [[Autocomplétion]]
+- [[Préférences diverses]]
 
 Les options de configuration sont stockées dans un fichier `.xml` à la racine du dossier `AppData`.
 
