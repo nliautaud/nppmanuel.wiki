@@ -78,34 +78,40 @@ Le plugin [[RegEx Helper]] permet de visualiser directement tous les résultats 
 
 ## Exemples
 
-### Supprimer les retours à la ligne=
+### Supprimer les retours à la ligne
 
-  - Sélectionnez un retour à la ligne, en sélectionnant de la fin d'une ligne au début de la suivante.
-  - Ouvrez la fenêtre de remplacement avec `Ctrl-h` et remplacez tout.
-
-Ainsi le texte :
-```
-a
-b
-c
-```
-Deviens :
-```abc```
-Ou en mettant une virgule et un espace dans le champ de remplacement, deviens :
-```a, b, c```
-
-### Supprimer les retours à la ligne en mode étendu=
-
-  - Ouvrez la fenêtre de remplacement avec `Ctrl-h` et sélectionnez le mode de recherche étendu.
-  - Recherchez **\r\n**, symboles du [CRLF](https://fr.wikipedia.org/wiki/Carriage_Return_Line_Feed), (*carriage return* et *line feed* : retour chariot et saut de ligne, un héritage des machines à écrire) indiquant un retour à la ligne, et remplacez tout.
+- Sélectionnez un retour à la ligne, en sélectionnant de la fin d'une ligne au début de la suivante.
+- Ouvrez la fenêtre de remplacement avec `Ctrl-h` et remplacez tout.
 
 Ainsi le texte :
-```
-a
-b
-c
-```
+
+    a
+    b
+    c
+
 Deviens :
-```abc```
+
+    abc
+
 Ou en mettant une virgule et un espace dans le champ de remplacement, deviens :
-```a, b, c```
+
+    a, b, c
+
+### Supprimer les retours à la ligne en mode étendu
+
+- Ouvrez la fenêtre de remplacement avec `Ctrl-h` et sélectionnez le mode de recherche étendu.
+- Recherchez **\r\n**, symboles du [CRLF](https://fr.wikipedia.org/wiki/Carriage_Return_Line_Feed), (*carriage return* et *line feed* : retour chariot et saut de ligne, un héritage des machines à écrire) indiquant un retour à la ligne, et remplacez tout.
+
+Ainsi le texte :
+
+    a
+    b
+    c
+
+Deviens :
+
+    abc
+
+Ou en mettant une virgule et un espace dans le champ de remplacement, deviens :
+
+    a, b, c
