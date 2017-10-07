@@ -16,7 +16,7 @@ Le Plugin Manager et quelques autres plugins particulièrement utiles sont dispo
 - [[SourceCookifier]] : Liste des éléments du code
 - [[Spell-Checker]] : Correcteur orthographique
 - [[TextFX]] : Outils d'édition
-- [[Zen Coding]] : Création rapide de structure html/css
+- [[Emmet]] : Création rapide de structures html/css
 
 Un plugin en particulier a été intégré directement au logiciel, après des années de loyaux services :
 
