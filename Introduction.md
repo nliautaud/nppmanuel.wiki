@@ -4,7 +4,7 @@ Il ne s'agit ni d'un environnement de développement, ni d'un logiciel de traite
 
 Un Notepad "plus plus", codé en C++.
 
-Il prend en charge une cinquantaine de langages différents, une infinité de langages personnalisés, et un nombre incalculable de fonctionnalités que ce manuel va en partie passer en revue, comme des [[recherches|recherches avancées]], des [[macros]], des [[plugins]]
+Il prend en charge une cinquantaine de langages différents, une infinité de langages personnalisés, et un nombre incalculable de fonctionnalités que ce manuel va en partie passer en revue, comme des [[recherches|recherches avancées]], des [[macros|Les macros]], des [[plugins|Les plugins]]
 
 ## Auteurs
 
