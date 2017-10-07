@@ -1,0 +1,26 @@
+## Avec des [[Macros]]
+
+En allant en fin de ligne, puis encore à droite !
+
+  - Lancer l'enregistrement avec `Ctrl-Shift-r`,
+  - Aller en fin de ligne avec la touche `Fin`,
+  - Aller en début de ligne suivante en appuyant une ou plusieurs fois sur la touche `flèche droite` du clavier,
+  - Écrire ce qu'on veut insérer,
+  - Stopper l'enregistrement avec `Ctrl-Shift-r`,
+  - Ouvrir la fenêtre *Exécuter une macro en boucle* depuis le menu *Macro*,
+  - Sélectionner *Jusqu'à la fin du fichier* et valider.
+
+
+```
+a
+b
+c
+```
+
+Pourrait donner ainsi :
+
+```
+- a
+- b
+- c
+```
