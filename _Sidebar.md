@@ -3,7 +3,7 @@
 
   1. [[Téléchargement]]
   2. [[Installation]]
-  3. [[L'interface]]
+  3. [[Interface]]
 
 **Édition**
 
@@ -15,13 +15,13 @@
 
   1. [[Recherches et remplacements]]
   2. [[Les expressions régulières]]
-  3. [[Les macros]]
+  3. [[Macros]]
 
 **Personnalisation**
 
-  1. [[Les thèmes]]
-  2. [[Les options]]
-  3. [[Les plugins]]
+  1. [[Thèmes]]
+  2. [[Préférences]]
+  3. [[Plugins]]
 
 **Annexes**
 
