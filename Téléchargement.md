@@ -1,5 +1,3 @@
-# Téléchargement
-
 Il est toujours conseillé de télécharger si possible la dernière version du logiciel depuis son site officiel, ou depuis un site de confiance. L'adresse [notepad-plus-plus.org/fr/download](http://notepad-plus-plus.org/fr/download) permet d'accéder directement à la page d'information de la dernière version en date et de télécharger son *Installer*, l'exécutable classique avec fenêtre et options. Il ne manque plus qu'à lancer l'[installation de Notepad++](installation.md) en double cliquant sur le fichier.
 
 	npp.x.x.x.Installer.exe
