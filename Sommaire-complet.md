@@ -74,5 +74,3 @@
 - [[Supprimer des décimales]]
 - [[Supprimer des retours à la ligne]]
 - [[Espaces et tabulations]]
-
-[[Contribuer]]
