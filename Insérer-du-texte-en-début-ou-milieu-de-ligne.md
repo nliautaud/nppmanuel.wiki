@@ -1,3 +1,30 @@
+## Avec des [[Expressions régulières]]
+
+Ouvrir la fenêtre de remplacement avec `Ctrl-h`, et sélectionner le mode *Expressions Régulières*.
+
+Rechercher le premier caractères en début de ligne (dans un groupe pour pouvoir le ré-écrire) avec :
+```regex
+^(.)
+```
+
+Remplacer par le texte voulu suivi du résultat du groupe, par exemple :
+```regex
+- \1
+```
+
+Ainsi le texte :
+```
+abricot
+banane
+cerise
+```
+Deviens :
+```
+- abricot
+- banane
+- cerise
+```
+
 ## Avec des [[Macros]]
 
 En allant en fin de ligne, puis encore à droite !
