@@ -11,7 +11,8 @@
 
   1. [[Langages et colorisation]]
   2. [[Raccourcis claviers]]
-  3. [[Sélections multiples et mode colonne]]
+  3. [[Sélections multiples]]
+  4. [[Mode colonne]]
 
 **Automatismes**
 
