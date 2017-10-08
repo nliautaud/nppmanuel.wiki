@@ -1,3 +1,4 @@
+![](http://notepad-plus.sourceforge.net/commun/images/chameleon-pencil-big.png)
 
 [[Notepad++]]
 
