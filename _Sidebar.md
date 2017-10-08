@@ -16,7 +16,7 @@
 **Automatismes**
 
   1. [[Recherches et remplacements]]
-  2. [[Les expressions régulières]]
+  2. [[Expressions régulières]]
   3. [[Macros]]
 
 **Personnalisation**
