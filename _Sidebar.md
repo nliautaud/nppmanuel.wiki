@@ -28,6 +28,7 @@
 
 **Annexes**
 
-  * [[FAQ]]
   * [[Historique des versions]]
-  * [[Liste des images]]
+
+[[Contribuer]]  
+[[Sommaire complet]]
