@@ -31,5 +31,4 @@
 
   * [[Historique des versions]]
 
-[[Contribuer]]  
 [[Sommaire complet]]
