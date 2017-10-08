@@ -10,4 +10,8 @@ Pour séparer les numéros du reste du texte, placer le curseur entre les deux e
 
 Via la fonction automatique *Insert Line Numbers*.
 
+    00000001 a
+    00000002 b
+    00000003 c
+
 Pour supprimer les zéros en trop ou formater le résultat, utiliser la fenêtre de [[Recherches et remplacements]] et les [[Expressions régulières]], en recherchant par exemple `^00+`.
