@@ -7,7 +7,7 @@ La barre d'outils est la barre supérieure composée d'icônes, raccourcis vers 
   * Créer, ouvrir, enregistrer, fermer ou imprimer des documents.
   * Couper, copier, coller la sélection.
   * Annuler ou rétablir des modifications.
-  * [[Rechercher ou remplacer]] dans le document.
+  * [[Recherches et remplacements]] dans le document.
   * Zommer/dézommer.
   * Synchroniser le défilement entre les vues.
   * Activer les retours à la ligne, afficher les caractères d'espacement ou les guides d'indentation, définir le langage, afficher le [[Plan du document]] ou la [[Liste des fonctions]].
@@ -16,13 +16,13 @@ La barre d'outils est la barre supérieure composée d'icônes, raccourcis vers 
 
 ##  Zone d'édition
 
-Il s'agit évidemment de la zone centrale du logiciel. La partie [[Préférences d'édition]] des [[Préférences]] lui est dédié afin de personnaliser certains détails et ses fonctionnalités.
+Il s'agit évidemment de la zone centrale du logiciel. La partie [[Zones d'édition]] des [[Préférences]] lui est dédié afin de personnaliser certains détails et ses fonctionnalités.
 
 ![La zone d'édition](https://github.com/nliautaud/nppmanuel/blob/master/images/npp_zone_edition.png)
 
 La zone d'édition peut être scindées en deux vues distinctes, à la manière d'un split-screen vertical, chaque partie pouvant acceuillir des documents différents ou le clone d'un document. Un document cloné dans une autre vue pourra être observé et édité de deux endroits en même temps.
 
-//Affichage// -> //Déplacer/cloner le document actuel//
+*Affichage* -> *Déplacer/cloner le document actuel*
 
 ![Deux documents dans deux vues](https://github.com/nliautaud/nppmanuel/blob/master/images/npp_vues.png)
 
@@ -34,7 +34,7 @@ La séparation entre les deux vues peut être déplacée avec la souris pour lai
 
 Lorsqu'un délimiteur du langage est sélectionné, comme un crochet, une parenthèse ou l'accolade d'une instruction, il se colore en rouge et son jumeau ouvrant ou fermant aussi. Si le délimiteur jumeau est manquant, l'élément sélectionné ne se colorera pas.
 
-Dans le cas d'une accolade dans un langage de type C une ligne de pointillé rouge indique son niveau d'indentation, et dans le cas d'un [langage de balisage](https://fr.wikipedia.org/wiki/langage de balisage) les balises d'ouverture et de fermeture correspondantes se colorent aussi.
+Dans le cas d'une accolade dans un langage de type C une ligne de pointillé rouge indique son niveau d'indentation, et dans le cas d'un [langage de balisage](https://fr.wikipedia.org/wiki/Langage_de_balisage) les balises d'ouverture et de fermeture correspondantes se colorent aussi.
 !
 
 |![Une paire de parenthèses](https://github.com/nliautaud/nppmanuel/blob/master/images/notepadpp_paireparentheses.png)|![Indication des indentations](https://github.com/nliautaud/nppmanuel/blob/master/images/notepadpp_paireaccolades.png)|![Indication des balises](https://github.com/nliautaud/nppmanuel/blob/master/images/notepadpp_pairebalises.png)
@@ -56,15 +56,15 @@ L'icône de disquette précédant le nom du fichier sur un onglet indique l'éta
 
 ###  Changer de document
 
-Des [[Raccourcis clavier#Onglets]] permettent de basculer sur un onglet spécifique ou de les passer en revue.
+Des [[Raccourcis claviers]] permettent de basculer sur un onglet spécifique ou de les passer en revue.
 
 Lorsqu'il y a plus d'onglets que la largeur de la fenêtre ne puisse afficher deux boutons droite/gauche apparaissent pour les faire défiler. L'option "multiligne" des [[Préférences générales]] remplace ce comportement par l'affichage des onglets sur plusieurs lignes.
 
-Le [[commutateur_document]] est une autre forme d'affichage des documents ouverts qui peut potentiellement remplacer la barre d'onglet, pour gagner de la place sur la zone d'édition ou gérer un plus grand nombre de documents.
+Le [[Commutateur de document]] est une autre forme d'affichage des documents ouverts qui peut potentiellement remplacer la barre d'onglet, pour gagner de la place sur la zone d'édition ou gérer un plus grand nombre de documents.
 
 ##  Barre d'état
 
-La barre d'état est la barre inférieure contenant des informations sur le document actuel et la sélection. Elle ne peut pas être redimensionnée ou déplacée, et peut être désactivée dans la partie [[Préférences générales]] des [[Préférences]].
+La barre d'état est la barre inférieure contenant des informations sur le document actuel et la sélection. Elle ne peut pas être redimensionnée ou déplacée, et peut être désactivée dans les [[Préférences générales]].
 
 ![La barre d'état, là](https://github.com/nliautaud/nppmanuel/blob/master/images/npp_barre_etat.png)
 
@@ -73,11 +73,22 @@ Elle est scindée en plusieurs parties qui indiquent, de la gauche vers la droit
   * le nombre de bits et le nombre de lignes
   * la position du curseur (ligne et colonne) et le nombre de caractères sélectionnés
   * le type de retours à la ligne (UNIX, Mac, Windows)
-  * le type d'encodage (UTF-8, ANSI, etc.)
+  * le type d'encodage du fichier (UTF8, ANSI, etc.)
   * le mode de curseur (insertion ou écrasement)
 
+### Fichier/language
 
+![Langage utilisé et informations sur le contenu dans la barre d'état.](https://github.com/nliautaud/nppmanuel/blob/master/images/notepadpp_bottombar1.png)
 
+Il est possible de définir le type de langage du document en utilisant le menu *Langage* ou en ouvrant/enregistrant un fichier (détection de l'extension). Le langage par défaut d'un nouveau document est définit dans la partie [[Nouveau document]] des [[Préférences]].
+
+### Formats de saut de ligne, encodage et mode de curseur
+
+![Format des sauts de ligne, encodage du texte et type d'édition dans la barre d'état.](https://github.com/nliautaud/nppmanuel/blob/master/images/notepadpp_bottombar3.png)
+
+Le format des sauts de ligne par défaut d'un nouveau document est définit dans la partie [[Nouveau document]] des [[Préférences]].
+
+Il est possible de changer le type d'encodage du document à la volée en utilisant le menu *Encodage*, et le type d'encodage par défaut d'un nouveau document est définit dans la partie [[Nouveau document]] des [[Préférences]].
 
 ##  Panneaux
 
