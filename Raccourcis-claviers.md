@@ -1,5 +1,3 @@
-#  Raccourcis clavier
-
 Les raccourcis propres aux **plugins** sont traités dans la partie [[Plugins]], ceux propres aux **macros** dans la partie [[Macros]].
 
 ## Raccourcis clavier par défaut
