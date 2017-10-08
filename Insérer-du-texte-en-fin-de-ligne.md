@@ -1,3 +1,30 @@
+
+## Avec des [[Expressions régulières]]
+
+Ouvrir la fenêtre de remplacement avec `Ctrl-h`, et sélectionner le mode *Expressions Régulières*.
+
+Rechercher le dernier caractère en fin de ligne (dans un groupe pour pouvoir le ré-écrire) avec :
+```regex
+(.)$
+```
+Remplacer par le résultat du groupe suivi du texte voulu, par exemple :
+```regex
+\1 :
+```
+
+Ainsi le texte :
+```
+abricot
+banane
+cerise
+```
+Deviens :
+```
+abricot :
+banane :
+cerise :
+```
+
 ## Avec des [[Macros]]
 
 En enregistrant l'appui sur la touche Fin du clavier.
