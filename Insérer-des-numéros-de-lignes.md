@@ -1,4 +1,4 @@
-## Avec l' [[Éditeur de Colonne]]
+## Avec l' [[Éditeur de Colonne|Mode colonne]]
 
 Placer le curseur à l'endroit voulu et ouvrir l'Éditeur de Colonne avec `Alt+C`.
 
