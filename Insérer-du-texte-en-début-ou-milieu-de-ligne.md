@@ -1,4 +1,8 @@
-## Avec l' [[Éditeur de Colonne]]
+## Avec le [[Mode colonne]]
+
+Placer le curseur en début ou milieu de ligne, utiliser la combinaison `Alt`, `Shift` et `Flèche du bas` pour étendre l'édition à la colonne de dimension voulue et taper le texte voulu.
+
+## Avec l' [[Éditeur de Colonne|Mode colonne]]
 
 Placer le curseur en début ou milieu de ligne et ouvrir l'Éditeur de Colonne avec `Alt+C`. 
 Choisir *Texte à insérer*, entrer le texte voulu et appuyer sur *OK*.
