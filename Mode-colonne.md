@@ -1,4 +1,12 @@
-L'Éditeur de Colonne de [[Notepad++]] permet d'insérer du texte verticalement.
+Le mode colonne s'active au moyen de la touche `Alt`.
+
+`Alt+Cliquer-glisser`
+
+`Alt+Shift+Flèches`
+
+## Éditeur de Colonne
+
+L'Éditeur de Colonne permet d'insérer du texte verticalement.
 
 Il s'ouvre avec `Alt-c`.
 
