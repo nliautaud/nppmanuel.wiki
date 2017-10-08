@@ -24,9 +24,7 @@ Faire préalablement une sélection, ou simplement pointer un mot, pré-remplis 
 
 ### Mode de recherche
 
-Lors d'une [[notepadpp:recherches|recherche ou d'un remplacement]], il est proposé de changer de *Mode de recherche*.
-
-- *Expression Régulière*: voir [[expreg]].
+Le *Mode de recherche* permet de passer d'un mode normal aux [[Expressions régulières]].
 
 ## Remplacement
 
