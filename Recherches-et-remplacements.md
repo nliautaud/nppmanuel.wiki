@@ -70,6 +70,6 @@ Chaque résultat ou chaque groupe de résultats peut se dérouler/enrouler en cl
 
 ## Les plugins utiles
 
-La fenêtre [[Find/Replace]] de [[TextFX]] est faite pour la manipulation d'expressions régulières, et contiens plusieurs fonctionnalités supplémentaires rendant le travail plus aisé.
+La fenêtre *Find/Replace* de [[TextFX]] est faite pour la manipulation d'expressions régulières, et contiens plusieurs fonctionnalités supplémentaires rendant le travail plus aisé.
 
 Le plugin [[RegEx Helper]] permet de visualiser directement tous les résultats d'un motif d'expression régulière.
