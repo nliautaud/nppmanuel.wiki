@@ -1,3 +1,8 @@
+## Avec l' [[Éditeur de Colonne]]
+
+Placer le curseur en début ou milieu de ligne et ouvrir l'Éditeur de Colonne avec `Alt+C`. 
+Choisir *Texte à insérer*, entrer le texte voulu et appuyer sur *OK*.
+
 ## Avec des [[Expressions régulières]]
 
 Ouvrir la fenêtre de remplacement avec `Ctrl-h`, et sélectionner le mode *Expressions Régulières*.
