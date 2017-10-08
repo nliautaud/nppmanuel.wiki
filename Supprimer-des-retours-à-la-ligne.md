@@ -1,3 +1,24 @@
+Comment supprimer des retours à la ligne dans un fichier au moyen de [[Notepad++]].
+
+Exemple : 
+
+    a
+    b
+    c
+
+Résultat : 
+
+    abc
+
+Ou n'importe quel délimiteur : 
+
+    a, b, c
+
+## Avec des [[Recherches et remplacements]]
+
+Sélectionnez un retour à la ligne, en sélectionnant de la fin d'une ligne au début de la suivante puis ouvrez la fenêtre de remplacement avec `Ctrl-h` et remplacez tout. Le texte dans *Remplacer par* servira de délimiteur.
+
+Il est aussi possible de rechercher `\r?\n` (voir [CRLF](https://fr.wikipedia.org/wiki/Carriage_Return_Line_Feed)) en mode de recherche étendu.
 
 ## Avec des [[Macros]]
 
