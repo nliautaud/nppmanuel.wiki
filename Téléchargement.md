@@ -22,4 +22,4 @@ Notepad++ est un logiciel open source, et offre donc une archive de son code sou
 
 ## Mac et Linux
 
-Notepad++ est un logiciel propre à Windows. Il n'existe pas et n'existera jamais de version Mac ou Linux, pour lesquels existent un grand nombre d'alternatives de grande qualité. Il est possible, en dernier recours, d' [[Installer Notepad++ sur Linux]].
+Notepad++ est un logiciel propre à Windows. Il n'existe pas et n'existera jamais de version Mac ou Linux, pour lesquels existent un grand nombre d'alternatives de grande qualité. Il est possible, en dernier recours, d' [[Installer Notepad++ sous Linux]].
